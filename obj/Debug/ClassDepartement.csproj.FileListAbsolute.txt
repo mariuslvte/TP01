@@ -1,0 +1,6 @@
+C:\Users\lavalette\source\repos\GestDepartement\ClassDepartement\bin\Debug\ClassDepartement.dll
+C:\Users\lavalette\source\repos\GestDepartement\ClassDepartement\bin\Debug\ClassDepartement.pdb
+C:\Users\lavalette\source\repos\GestDepartement\ClassDepartement\obj\Debug\ClassDepartement.csproj.AssemblyReference.cache
+C:\Users\lavalette\source\repos\GestDepartement\ClassDepartement\obj\Debug\ClassDepartement.csproj.CoreCompileInputs.cache
+C:\Users\lavalette\source\repos\GestDepartement\ClassDepartement\obj\Debug\ClassDepartement.dll
+C:\Users\lavalette\source\repos\GestDepartement\ClassDepartement\obj\Debug\ClassDepartement.pdb
